@@ -766,7 +766,7 @@
   <div class="s-label">03 — إزاي بتشتغل</div>
   <h2 class="s-title">أربع خطوات <span class="hl">وتبقى جوّه</span></h2>
   <p class="lead">
-    مفيش منصة معقدة ومفيش تطبيق تنزله. بتسجل، بتدفع، بيوصلك كود الدخول، وبتلاقي الدروس
+    مفيش منصة معقدة ومفيش تطبيق تنزله. بتسجل، بتدفع، توصلك دعوة الفصل على إيميلك، وبتلاقي الدروس
     والتمارين في مكان واحد.
   </p>
 
@@ -783,8 +783,8 @@
     </div>
     <div class="step">
       <div class="n">03</div>
-      <h4>يوصلك كود الدخول</h4>
-      <p>كود جوجل كلاسروم للفصل بتاعك، ولينك جروب الواتساب. بتفتح الدروس على طول.</p>
+      <h4>توصلك دعوة الفصل</h4>
+      <p>دعوة جوجل كلاسروم على الإيميل اللي كتبته، ولينك جروب الواتساب. بتفتح الدروس على طول.</p>
       <p>الدروس على لينك يوتيوب غير معلن جوّه الفصل. اللي معاه اللينك بيشوف الدرس، فخليه لنفسك ومتشاركيهوش.</p>
     </div>
     <div class="step">
@@ -889,7 +889,7 @@
   <div class="s-label">06 — التسجيل</div>
   <h2 class="s-title">احجز مكانك <span class="hl">في دفعة ديسمبر</span></h2>
   <p class="lead">
-    سيب اسمك ورقم واتساب، وهنبعتلك بيانات الدفع وكود الدخول على نفس الرقم.
+    سيب اسمك ورقم واتساب وإيميلك، وهنبعتلك بيانات الدفع على واتساب، ودعوة الفصل على الإيميل.
     العرض لأول 10 طلبة أو لحد 31 ديسمبر، أيهما أقرب.
   </p>
 
@@ -901,7 +901,7 @@
       <input type="hidden" name="redirect" value="https://datamind-arabic.github.io/course.html?sent=1">
       <input type="checkbox" name="botcheck" style="display:none !important" tabindex="-1" autocomplete="off">
       <div class="fh">فورم التسجيل</div>
-      <div class="fs">حقلين بس، دقيقة واحدة.</div>
+      <div class="fs">تلات حقول، دقيقة واحدة.</div>
 
       <div class="field" id="f-name">
         <label for="name">الاسم</label>
@@ -916,15 +916,22 @@
         <div class="err">اكتب رقم مصري صح، 11 رقم بيبدأ بـ 010 أو 011 أو 012 أو 015.</div>
       </div>
 
+      <div class="field" id="f-email">
+        <label for="email">الإيميل</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="name@gmail.com" dir="ltr" required>
+        <div class="hint">عليه هتوصلك دعوة الفصل.</div>
+        <div class="err">اكتب إيميل صح، زي name@gmail.com.</div>
+      </div>
+
       <button class="btn solid" type="submit">ابعت الطلب <span class="arr">↗</span></button>
       <div class="send-err" id="sendErr">مش عارفين نبعت الطلب دلوقتي. جرب تاني بعد شوية.</div>
-      <div class="legal">الفورم بيتبعت عن طريق <bdi dir="ltr">Web3Forms</bdi>، وهي اللي بتوصلنا بيها الطلبات على إيميل القناة. اسمك ورقم واتسابك بنستخدمهم للتسجيل والمتابعة في الكورس بس، ومفيش رسايل دعاية.</div>
+      <div class="legal">الفورم بيتبعت عن طريق <bdi dir="ltr">Web3Forms</bdi>، وهي اللي بتوصلنا بيها الطلبات على إيميل القناة. اسمك ورقم واتسابك وإيميلك بنستخدمهم للتسجيل والمتابعة في الكورس بس، ومفيش رسايل دعاية.</div>
     </form>
 
     <div class="reg-done" id="regDone">
       <div class="ok">✓</div>
       <h4>وصلنا طلبك</h4>
-      <p>هنتواصل معاك على نفس رقم الواتساب اللي كتبته: بيانات الدفع، وبعدها كود الدخول للفصل وجروب الأسئلة.</p>
+      <p>هنتواصل معاك على نفس رقم الواتساب اللي كتبته ببيانات الدفع. وبعد ما نتأكد من التحويل، هتوصلك دعوة الفصل على الإيميل اللي كتبته، ولينك جروب الأسئلة على واتساب.</p>
     </div>
 
     <aside class="reg-side">
@@ -933,7 +940,7 @@
         <ol>
           <li>رسالة واتساب فيها بيانات إنستاباي أو فودافون كاش.</li>
           <li>تبعت صورة التحويل، ونتأكد في نفس اليوم.</li>
-          <li>يوصلك <b>كود الفصل</b> ولينك <b>جروب الأسئلة</b>.</li>
+          <li>توصلك <b>دعوة الفصل</b> على إيميلك، ولينك <b>جروب الأسئلة</b> على واتساب.</li>
           <li>أول درس الثلاثاء 15 ديسمبر 8 بالليل.</li>
         </ol>
       </div>
@@ -973,6 +980,7 @@
     var btn = form.querySelector("button[type=submit]");
     var nameEl = document.getElementById("name");
     var phoneEl = document.getElementById("phone");
+    var emailEl = document.getElementById("email");
 
     function digits(v) { return (v || "").replace(/\D/g, "").replace(/^0020/, "0").replace(/^\+?20/, "0"); }
     function showDone() {
@@ -988,13 +996,17 @@
       var okName = nameEl.value.trim().length >= 2;
       var p = digits(phoneEl.value);
       var okPhone = /^01[0125][0-9]{8}$/.test(p);
+      var okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailEl.value.trim());
 
       document.getElementById("f-name").classList.toggle("bad", !okName);
       document.getElementById("f-phone").classList.toggle("bad", !okPhone);
+      document.getElementById("f-email").classList.toggle("bad", !okEmail);
       nameEl.classList.toggle("bad", !okName);
       phoneEl.classList.toggle("bad", !okPhone);
+      emailEl.classList.toggle("bad", !okEmail);
       if (!okName) { nameEl.focus(); return; }
       if (!okPhone) { phoneEl.focus(); return; }
+      if (!okEmail) { emailEl.focus(); return; }
 
       err.classList.remove("on");
       btn.disabled = true;
@@ -1008,7 +1020,8 @@
           subject: FORM.subject,
           from_name: "Data Mind — كورس أونلاين",
           name: nameEl.value.trim(),
-          whatsapp: p
+          whatsapp: p,
+          email: emailEl.value.trim()
         })
       }).then(function (r) { return r.json(); }).then(function (data) {
         if (data && data.success) { showDone(); }
@@ -1027,6 +1040,10 @@
     phoneEl.addEventListener("input", function () {
       document.getElementById("f-phone").classList.remove("bad");
       phoneEl.classList.remove("bad");
+    });
+    emailEl.addEventListener("input", function () {
+      document.getElementById("f-email").classList.remove("bad");
+      emailEl.classList.remove("bad");
     });
   })();
 </script>
